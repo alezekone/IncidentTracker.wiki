@@ -1,0 +1,11 @@
+# Referencias a información, páginas, videos, etc útiles.
+
+Para entender Lombok:
+[¿Qué es Lombok? - YouTube](https://www.youtube.com/watch?v=RB5y9omjlqE)
+
+Sobre PlantUML:
+[Una playlist de YouTube sobre PlantUML:](https://www.youtube.com/playlist?list=PLPPxJMwitEl0-J8xO_z7SzjI9UTYH7dvz)
+
+Hibernate:
+[Videos muy claros, aunque bastante viejos:](https://www.youtube.com/@makigas/search?query=jpa)
+

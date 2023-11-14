@@ -9,3 +9,4 @@ Sobre PlantUML:
 Hibernate:
 [Videos muy claros, aunque bastante viejos:](https://www.youtube.com/@makigas/search?query=jpa)
 
+[Otro playlist sobre JPA, mucho más reciente.](https://www.youtube.com/watch?v=ppDv4N5A31E&list=PLQxX2eiEaqbxUrYkcsLADyzpX8ewgn_bM)
